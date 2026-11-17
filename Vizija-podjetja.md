@@ -1,0 +1,1 @@
+Naša vizija je postati priljubljena lokalna pekarna v Mariboru, znana po kakovosti, prijaznosti in svežini svojih izdelkov. Želimo ustvariti prostor, kamor se ljudje radi vračajo po svoj najljubši kruh, pecivo ali jutranji prigrizek.
